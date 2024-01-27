@@ -14,17 +14,20 @@ To install the system, follow these steps:
                       |--->npm i
 3. Goto server
             |--->npm i
+
+
 ## Features
 
 ### Automated Attendance
 
-Our system provides automated attendance tracking using AI algorithms...
+Our system provides automated attendance tracking.
+
+coming soon more features.....
 
 ...
 
 ## User Guide
 
-Learn how to use the attendance management system with our comprehensive user guide...
-
+Coming Soon.....
 ...
 
